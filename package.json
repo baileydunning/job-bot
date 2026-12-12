@@ -11,7 +11,7 @@
     "setup": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx src/cli/index.ts setup",
     "discover": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx src/cli/index.ts discover",
     "match": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx src/cli/index.ts match",
-    "prepare": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx src/cli/index.ts prepare",
+    "prepare-jobs": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx src/cli/index.ts prepare",
     "apply": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx src/cli/index.ts apply",
     "submit": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx src/cli/index.ts submit",
     "daily": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx src/cli/index.ts daily",

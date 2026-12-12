@@ -91,7 +91,7 @@ Settings, Sending: tick **Submissions enabled** and choose **Assisted**. Autonom
 | `npm run daily` | Decisions, discovery, scoring, preparation, submission, report, dashboard export |
 | `npm run submit` | Decisions and submission of approved applications |
 | `npm run discover` / `npm run match` | Find jobs / re-score |
-| `npm run prepare -- --job ID` | Prepare one job |
+| `npm run prepare-jobs -- --job ID` | Prepare one job |
 | `npm run apply -- --dry-run` | Fill approved forms for evidence, never submit |
 | `npm run apply -- --assisted --app ID` | Fill in a visible browser and wait for you to submit |
 | `npm run cli -- watch` | Local stand-in for GitHub Actions: processes dashboard clicks (Apply, approvals) every 30 seconds |
