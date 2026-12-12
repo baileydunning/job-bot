@@ -1,0 +1,191 @@
+{
+ "id": 1001,
+ "title": "Frontend Engineer",
+ "first_published": "2026-12-10T16:00:00Z",
+ "updated_at": "2026-12-11T10:00:00Z",
+ "location": {
+  "name": "Remote - United States"
+ },
+ "absolute_url": "https://www.examplelearn.com/careers?gh_jid=1001",
+ "pay_input_ranges": [
+  {
+   "min_cents": 13000000,
+   "max_cents": 16500000,
+   "currency_type": "USD",
+   "title": "US base salary"
+  }
+ ],
+ "content": "&lt;p&gt;ExampleLearn builds reading tools used by students and teachers in K-12 classrooms.&lt;/p&gt;&lt;h3&gt;What you&#x27;ll do&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Design and build new learner-facing features in React and TypeScript&lt;/li&gt;&lt;li&gt;Work with product designers to ship accessible experiences end-to-end&lt;/li&gt;&lt;li&gt;Write well-tested code and take part in code review&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Qualifications&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;3+ years of professional experience building web applications&lt;/li&gt;&lt;li&gt;Strong TypeScript, React, HTML and CSS&lt;/li&gt;&lt;li&gt;Experience with accessibility (WCAG)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Nice to have&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Node.js&lt;/li&gt;&lt;li&gt;GraphQL&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This role is fully remote within the United States.&lt;/p&gt;",
+ "questions": [
+  {
+   "required": true,
+   "label": "First Name",
+   "fields": [
+    {
+     "name": "first_name",
+     "type": "input_text"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "label": "Last Name",
+   "fields": [
+    {
+     "name": "last_name",
+     "type": "input_text"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "label": "Email",
+   "fields": [
+    {
+     "name": "email",
+     "type": "input_text"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "label": "Phone",
+   "fields": [
+    {
+     "name": "phone",
+     "type": "input_text"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "label": "Resume/CV",
+   "fields": [
+    {
+     "name": "resume",
+     "type": "input_file"
+    },
+    {
+     "name": "resume_text",
+     "type": "textarea"
+    }
+   ]
+  },
+  {
+   "required": false,
+   "label": "Cover Letter",
+   "fields": [
+    {
+     "name": "cover_letter",
+     "type": "input_file"
+    },
+    {
+     "name": "cover_letter_text",
+     "type": "textarea"
+    }
+   ]
+  },
+  {
+   "required": false,
+   "label": "LinkedIn Profile",
+   "fields": [
+    {
+     "name": "question_201",
+     "type": "input_text"
+    }
+   ]
+  },
+  {
+   "required": false,
+   "label": "Website",
+   "fields": [
+    {
+     "name": "question_202",
+     "type": "input_text"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "label": "Are you legally authorized to work in the United States?",
+   "fields": [
+    {
+     "name": "question_203",
+     "type": "multi_value_single_select",
+     "values": [
+      {
+       "label": "Yes",
+       "value": 1
+      },
+      {
+       "label": "No",
+       "value": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "required": true,
+   "label": "Will you now or in the future require visa sponsorship?",
+   "fields": [
+    {
+     "name": "question_204",
+     "type": "multi_value_single_select",
+     "values": [
+      {
+       "label": "Yes",
+       "value": 1
+      },
+      {
+       "label": "No",
+       "value": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "required": false,
+   "label": "Why are you interested in ExampleLearn?",
+   "fields": [
+    {
+     "name": "question_205",
+     "type": "textarea"
+    }
+   ]
+  }
+ ],
+ "compliance": [
+  {
+   "type": "eeoc",
+   "questions": [
+    {
+     "required": false,
+     "label": "Gender",
+     "fields": [
+      {
+       "name": "gender",
+       "type": "multi_value_single_select",
+       "values": [
+        {
+         "label": "Male",
+         "value": 1
+        },
+        {
+         "label": "Female",
+         "value": 2
+        },
+        {
+         "label": "Decline To Self Identify",
+         "value": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "company_name": "ExampleLearn"
+}

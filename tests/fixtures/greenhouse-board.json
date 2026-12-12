@@ -1,0 +1,86 @@
+{
+ "jobs": [
+  {
+   "id": 1001,
+   "title": "Frontend Engineer",
+   "first_published": "2026-12-10T16:00:00Z",
+   "updated_at": "2026-12-11T10:00:00Z",
+   "location": {
+    "name": "Remote - United States"
+   },
+   "absolute_url": "https://www.examplelearn.com/careers?gh_jid=1001",
+   "pay_input_ranges": [
+    {
+     "min_cents": 13000000,
+     "max_cents": 16500000,
+     "currency_type": "USD",
+     "title": "US base salary"
+    }
+   ],
+   "content": "&lt;p&gt;ExampleLearn builds reading tools used by students and teachers in K-12 classrooms.&lt;/p&gt;&lt;h3&gt;What you&#x27;ll do&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Design and build new learner-facing features in React and TypeScript&lt;/li&gt;&lt;li&gt;Work with product designers to ship accessible experiences end-to-end&lt;/li&gt;&lt;li&gt;Write well-tested code and take part in code review&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Qualifications&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;3+ years of professional experience building web applications&lt;/li&gt;&lt;li&gt;Strong TypeScript, React, HTML and CSS&lt;/li&gt;&lt;li&gt;Experience with accessibility (WCAG)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Nice to have&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Node.js&lt;/li&gt;&lt;li&gt;GraphQL&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This role is fully remote within the United States.&lt;/p&gt;"
+  },
+  {
+   "id": 1002,
+   "title": "Forward Deployed Engineer",
+   "first_published": "2026-12-11T16:00:00Z",
+   "location": {
+    "name": "Remote - US"
+   },
+   "absolute_url": "https://x/1002",
+   "content": "&lt;p&gt;Work with customers to implement our platform.&lt;/p&gt;"
+  },
+  {
+   "id": 1003,
+   "title": "Software Engineer, Enterprise",
+   "first_published": "2026-12-11T16:00:00Z",
+   "location": {
+    "name": "Remote - US"
+   },
+   "absolute_url": "https://x/1003",
+   "content": "&lt;p&gt;You will be customer-facing, working directly with enterprise customers to implement and integrate our product. Lead proofs of concept and product demos for prospects alongside account executives. Own customer onboarding and support escalations. Travel to customer sites up to 30%.&lt;/p&gt;&lt;p&gt;Requirements: 4+ years of experience with JavaScript.&lt;/p&gt;"
+  },
+  {
+   "id": 1004,
+   "title": "Senior Software Engineer",
+   "first_published": "2026-12-09T16:00:00Z",
+   "location": {
+    "name": "Remote (US)"
+   },
+   "absolute_url": "https://x/1004",
+   "content": "&lt;p&gt;Build and ship product features in TypeScript and React. Note: we are currently unable to hire employees residing in Colorado, New York or California.&lt;/p&gt;"
+  },
+  {
+   "id": 1005,
+   "title": "Staff Software Engineer",
+   "first_published": "2026-12-11T16:00:00Z",
+   "location": {
+    "name": "Remote - US"
+   },
+   "absolute_url": "https://x/1005",
+   "content": "&lt;p&gt;Build things.&lt;/p&gt;"
+  },
+  {
+   "id": 1006,
+   "title": "Gameplay Engineer",
+   "first_published": "2026-12-11T12:00:00Z",
+   "location": {
+    "name": "Remote, United States"
+   },
+   "absolute_url": "https://x/1006",
+   "content": "&lt;p&gt;Our studio makes cozy games for players of all ages.&lt;/p&gt;&lt;h3&gt;Responsibilities&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Build gameplay systems and tools in TypeScript&lt;/li&gt;&lt;li&gt;Prototype and iterate with designers on game mechanics&lt;/li&gt;&lt;li&gt;Improve performance across web and desktop builds&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Requirements&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;4+ years of experience writing production code&lt;/li&gt;&lt;li&gt;TypeScript or JavaScript, HTML5 Canvas or WebGL&lt;/li&gt;&lt;li&gt;Shipped at least one game&lt;/li&gt;&lt;/ul&gt;"
+  },
+  {
+   "id": 1007,
+   "title": "Software Engineer",
+   "first_published": "2026-12-11T12:00:00Z",
+   "location": {
+    "name": "Denver, CO"
+   },
+   "absolute_url": "https://x/1007",
+   "content": "&lt;p&gt;This is a hybrid role, 3 days a week in the office. Build features in React.&lt;/p&gt;"
+  }
+ ],
+ "meta": {
+  "total": 7
+ }
+}

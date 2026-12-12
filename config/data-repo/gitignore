@@ -1,0 +1,6 @@
+# Files that must never be committed to the data repo
+run.lock
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+logs/

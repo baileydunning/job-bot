@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Frontend Engineer - ExampleLearn</title>
+<style>.field{margin:8px 0}.listbox{border:1px solid #ccc}.listbox[hidden]{display:none}</style></head>
+<body>
+<h1>Frontend Engineer</h1>
+<p>ExampleLearn - Remote</p>
+<form id="application-form" novalidate>
+  <div class="field"><label for="first_name">First Name*</label><input id="first_name" name="first_name" required></div>
+  <div class="field"><label for="last_name">Last Name*</label><input id="last_name" name="last_name" required></div>
+  <div class="field"><label for="email">Email*</label><input id="email" name="email" type="email" required></div>
+  <div class="field"><label for="phone">Phone*</label><input id="phone" name="phone" required></div>
+  <div class="field"><label for="resume">Resume/CV*</label><input id="resume" name="resume" type="file" required style="display:none"></div>
+  <div class="field"><label for="cover_letter">Cover Letter</label><input id="cover_letter" name="cover_letter" type="file" style="display:none"></div>
+  <div class="field"><label for="question_201">LinkedIn Profile</label><input id="question_201" name="question_201"></div>
+  <div class="field"><label for="question_202">Website</label><input id="question_202" name="question_202"></div>
+  <div class="field"><label for="question_203">Are you legally authorized to work in the United States?*</label>
+    <select id="question_203" name="question_203" required><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div class="field"><label for="question_204">Will you now or in the future require visa sponsorship?*</label>
+    <select id="question_204" name="question_204" required><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div class="field"><label for="question_205">Why are you interested in ExampleLearn?</label><textarea id="question_205" name="question_205"></textarea></div>
+  <div class="field select-shell"><label for="gender">Gender</label>
+    <input id="gender" role="combobox" aria-expanded="false" aria-controls="gender-list" autocomplete="off">
+    <div id="gender-list" role="listbox" class="listbox" hidden>
+      <div role="option">Male</div><div role="option">Female</div><div role="option">Decline To Self Identify</div>
+    </div></div>
+  <button type="submit">Submit application</button>
+</form>
+<script>
+  const combo = document.getElementById('gender');
+  const list = document.getElementById('gender-list');
+  combo.addEventListener('click', () => { list.hidden = false; combo.setAttribute('aria-expanded', 'true'); });
+  for (const opt of list.querySelectorAll('[role=option]')) {
+    opt.addEventListener('click', () => { combo.value = opt.textContent; list.hidden = true; });
+  }
+  document.getElementById('application-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const form = e.target;
+    let bad = false;
+    for (const el of form.querySelectorAll('[required]')) {
+      const empty = el.type === 'file' ? !el.files.length : !el.value;
+      el.setAttribute('aria-invalid', empty ? 'true' : 'false');
+      bad = bad || empty;
+    }
+    if (bad) return;
+    if (location.search.includes('captcha=1')) {
+      const f = document.createElement('iframe');
+      f.title = 'recaptcha challenge expires in two minutes';
+      f.style.width = '300px'; f.style.height = '300px';
+      document.body.appendChild(f);
+      return;
+    }
+    const data = {};
+    for (const el of form.elements) if (el.name) data[el.name] = el.type === 'file' ? (el.files[0] && el.files[0].name) : el.value;
+    data.gender = combo.value;
+    await fetch('/submit', { method: 'POST', body: JSON.stringify(data) });
+    history.pushState({}, '', location.pathname + '/confirmation');
+    document.body.innerHTML = '<h1>Thank you for applying.</h1><p>Your application has been submitted.</p>';
+  });
+</script>
+</body>
+</html>

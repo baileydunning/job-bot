@@ -1,0 +1,85 @@
+{
+  "firstName": "Alex",
+  "lastName": "Example",
+  "email": "alex@example.com",
+  "phone": null,
+  "location": {
+    "city": "Denver",
+    "state": "Colorado",
+    "stateAbbr": "CO",
+    "country": "United States"
+  },
+  "links": {
+    "portfolio": "https://example.com",
+    "github": "https://github.com/example",
+    "linkedin": "https://www.linkedin.com/in/example",
+    "other": []
+  },
+  "yearsExperience": 5,
+  "skills": [
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "Next.js",
+    "Vue",
+    "Nuxt",
+    "Phaser",
+    "Vite",
+    "HTML",
+    "CSS",
+    "Tailwind",
+    "Electron",
+    "Node.js",
+    "Express",
+    "REST",
+    "HarperDB",
+    "AWS",
+    "Terraform",
+    "GitHub Actions",
+    "CI/CD",
+    "Datadog",
+    "Grafana",
+    "PagerDuty",
+    "Observability",
+    "Performance",
+    "Load testing",
+    "Caching",
+    "Edge computing",
+    "Distributed systems",
+    "Accessibility",
+    "Localization",
+    "Leaflet",
+    "GraphQL",
+    "Docker",
+    "Figma",
+    "Browser extensions",
+    "Game development"
+  ],
+  "experience": [
+    {
+      "company": "Example Co",
+      "title": "Software Engineer",
+      "start": "2021-01",
+      "end": null
+    }
+  ],
+  "education": [],
+  "facts": [
+    {
+      "id": "example-1",
+      "source": "resume",
+      "tags": [
+        "frontend"
+      ],
+      "text": "At Example Co I built the checkout UI in React and TypeScript."
+    },
+    {
+      "id": "example-2",
+      "source": "resume",
+      "tags": [
+        "general"
+      ],
+      "text": "I mentored two junior engineers."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+ "firstName": "Alex",
+ "lastName": "Example",
+ "email": "alex@example.com",
+ "phone": null,
+ "location": {
+  "city": "Denver",
+  "state": "Colorado",
+  "stateAbbr": "CO",
+  "country": "United States"
+ },
+ "links": {
+  "portfolio": "https://example.com",
+  "github": "https://github.com/example",
+  "linkedin": "https://www.linkedin.com/in/example",
+  "other": [
+   {
+    "label": "Example Game",
+    "url": "https://game.example.com",
+    "tags": [
+     "game",
+     "product"
+    ]
+   }
+  ]
+ },
+ "yearsExperience": 6,
+ "skills": [
+  "TypeScript",
+  "JavaScript",
+  "React",
+  "Next.js",
+  "Vue",
+  "Nuxt",
+  "Phaser",
+  "Vite",
+  "HTML",
+  "CSS",
+  "Tailwind",
+  "Electron",
+  "Node.js",
+  "Express",
+  "REST",
+  "HarperDB",
+  "AWS",
+  "Terraform",
+  "GitHub Actions",
+  "CI/CD",
+  "Datadog",
+  "Grafana",
+  "PagerDuty",
+  "Observability",
+  "Performance",
+  "Load testing",
+  "Caching",
+  "Edge computing",
+  "Distributed systems",
+  "Accessibility",
+  "Localization",
+  "Leaflet",
+  "GraphQL",
+  "Docker",
+  "Figma",
+  "Browser extensions",
+  "Game development"
+ ],
+ "experience": [
+  {
+   "company": "Acme",
+   "title": "Software Engineer",
+   "start": "2021-05",
+   "end": "2025-07"
+  }
+ ],
+ "education": [],
+ "facts": [
+  {
+   "id": "fe",
+   "source": "test",
+   "tags": [
+    "frontend"
+   ],
+   "text": "At Acme I built web features with Vue.js, TypeScript and Vite."
+  },
+  {
+   "id": "perf",
+   "source": "test",
+   "tags": [
+    "performance",
+    "platform",
+    "fullstack"
+   ],
+   "text": "I cut API latency 65% with an edge caching layer in Node.js."
+  },
+  {
+   "id": "game-shipped",
+   "source": "test",
+   "tags": [
+    "game",
+    "product"
+   ],
+   "text": "I designed, built and shipped Example Game, a browser game in TypeScript and Phaser."
+  },
+  {
+   "id": "game-a11y",
+   "source": "test",
+   "tags": [
+    "accessibility",
+    "frontend",
+    "game"
+   ],
+   "text": "It ships with high-contrast and colorblind modes and rebindable keys."
+  },
+  {
+   "id": "edu",
+   "source": "test",
+   "tags": [
+    "edtech"
+   ],
+   "text": "I designed K-12 curriculum before moving into engineering."
+  },
+  {
+   "id": "mentor",
+   "source": "test",
+   "tags": [
+    "general"
+   ],
+   "text": "I mentored engineers and wrote documentation."
+  }
+ ],
+ "experienceSummary": "nearly 6 years",
+ "interests": {
+  "gaming": "I've been building my own game and want to keep making games."
+ }
+}

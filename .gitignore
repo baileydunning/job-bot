@@ -1,0 +1,14 @@
+node_modules/
+dist/
+apps/dashboard/dist/
+coverage/
+.DS_Store
+*.log
+
+# Everything personal stays local
+.env
+.env.*
+!.env.example
+data/
+*.pdf
+!tests/fixtures/*.pdf
